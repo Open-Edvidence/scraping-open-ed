@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ies.ed.gov)",
+      "Bash(python3:*)",
+      "Bash(timeout 90 python3:*)",
+      "Bash(tee:*)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(pip3 install:*)",
+      "Bash(timeout 30 python3:*)",
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(sqlite3:*)",
+      "Bash(zstd:*)",
+      "Bash(ls:*)",
+      "Bash(pkill:*)",
+      "Bash(wc:*)",
+      "WebSearch",
+      "WebFetch(domain:eric.ed.gov)",
+      "Bash(du:*)",
+      "Bash(git init:*)",
+      "WebFetch(domain:sciop.net)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

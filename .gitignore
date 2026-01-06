@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories (large downloaded content)
+practice_guides/
+intervention_reports/
+national\ academies\ reports/
+individual_studies/
+individual_studies_html/
+wwc\ individual\ study\ table/
+wwc\ individual\ study\ reviews/
+
+# Compressed archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Large log files and state
+*.log
+*_log.txt
+download_log.txt
+retry_log.txt
+full_retry_log.txt
+studies_download_log.txt
+studies_html_download_log.txt
+wwc_crawler.log
+
+# URL lists and failure reports
+all_failed_urls.txt
+clean_failed_urls.txt
+still_failed_urls.txt
+failed_study_html_urls.txt
+all_studies_seeds.txt
+wwc_studies_seeds.txt
+
+# SQLite databases (crawl state)
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-journal
+
+# Temporary files
+/tmp/
+.cache/
+
+# Keep these small files
+!seeds.txt
+!pyproject.toml
+!README.md
+!CLAUDE.md
+!IMPLEMENTATION_NOTES.md
