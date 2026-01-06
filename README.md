@@ -1,8 +1,24 @@
-# WWC Reviews of Individual Studies (RIS) Crawler - Step 1
+# Open Education Data Scrapers
 
-A production-grade web crawler for discovering and archiving What Works Clearinghouse (WWC) "Reviews of Individual Studies" pages.
+Production-grade scrapers for education research databases.
 
-**Step 1 Focus**: Discovery, fetching, and storage with full provenance. No effect size parsing yet.
+## Available Scrapers
+
+### 1. WWC Reviews of Individual Studies (RIS) Crawler
+
+A web crawler for discovering and archiving What Works Clearinghouse (WWC) "Reviews of Individual Studies" pages.
+
+**Status**: Step 1 complete - Discovery, fetching, and storage with full provenance
+
+See: `crawler/` directory
+
+### 2. ERIC API Scraper
+
+A high-performance scraper for downloading all metadata and PDFs from the ERIC (Education Resources Information Center) database.
+
+**Dataset**: 2.1M+ metadata records, ~450K-1M PDFs (~150-250 GB compressed)
+
+See: `eric/` directory and [eric/README.md](eric/README.md)
 
 ## Features
 
@@ -28,7 +44,23 @@ pip install -e ".[dev]"
 
 ## Quick Start
 
-### Basic crawl with RIS-only filtering
+### ERIC Scraper
+
+Download all ERIC metadata and PDFs:
+
+```bash
+python -m eric.main \
+  --out ./eric_data \
+  --max-records 2200000 \
+  --concurrency 10 \
+  --rps 1.0
+```
+
+See [eric/README.md](eric/README.md) for full documentation.
+
+### WWC RIS Crawler
+
+Basic crawl with RIS-only filtering
 
 ```bash
 python -m crawler.main \
